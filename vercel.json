@@ -1,1 +1,9 @@
-{"routes":[{"src":"/(.*)","status":410}]}
+{
+  "framework": null,
+  "installCommand": "echo 'Static notice only'",
+  "buildCommand": "mkdir -p offline && cp gone.txt offline/",
+  "outputDirectory": "offline",
+  "routes": [
+    { "src": "/(.*)", "dest": "/gone.txt", "status": 410 }
+  ]
+}
